@@ -9,6 +9,8 @@ I'm a robotics engineering student at **ENSTA Bretagne**, working on autonomous 
 | **[DebZero40](https://github.com/pauldebise/DebZero40)** | AlphaZero-style chess engine: MCTS guided by a residual CNN trained through distillation. UCI-compatible, live on [Lichess](https://lichess.org/@/debzero) at ~1000 nps on two CPU cores. | Python · TensorFlow · ONNX |
 | **[Autonomous surface vehicle](https://github.com/pauldebise/ddboat26)** | Boat that navigates Lake Guerlédan by itself: potential-field planning, PID heading control, GPS drift compensation, geofencing, two-boat coordination over UDP. | Python · GPS/IMU · Web HMI |
 | **[Foy'z platform](https://github.com/pauldebise/plateforme_foyz)** | Student-bar management platform in production at [foyz.fr](https://foyz.fr): cash register, student wallets, accounting, admin. CI, Docker, PostgreSQL. | Flask · PostgreSQL · Docker |
+| **[NN-framework](https://github.com/pauldebise/NN-framework)** | A NumPy deep-learning library built from scratch: layers, activations, losses and backpropagation by hand, PyQt interface, MNIST validation. | Python · NumPy · PyQt |
+
 
 ## Toolbox
 `Python` `Linux` `C++` `SQL` `PyTorch` `TensorFlow` `NumPy` `Flask` `FastAPI` `PostgreSQL` `Docker` `GitHub Actions`
