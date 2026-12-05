@@ -16,7 +16,7 @@ I'm a robotics engineering student at **ENSTA Bretagne**, working on autonomous 
 ## Toolbox
 `Python` `Linux` `C++` `SQL` `PyTorch` `TensorFlow` `NumPy` `Flask` `FastAPI` `PostgreSQL` `Docker` `GitHub Actions`
 ## Currently
-- Following my robotics engineering studies at ENSTA (Institut polytechnique de Paris)
+- Following my robotics engineering studies at ENSTA (Institut Polytechnique de Paris)
 - Building agentic AI and ML systems for clients through **Debise Développement**, my micro-enterprise.
 - IT system manager of the [Foy'z](foyz.fr)
 ---
