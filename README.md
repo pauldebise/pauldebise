@@ -1,16 +1,20 @@
-## Hi there 👋
+I'm a robotics engineering student at **ENSTA Bretagne**, working on autonomous marine robots, reinforcement learning and ML infrastructure. I like problems where the model has to survive in the real world: a chess engine that plays real games on Lichess, a boat that has to operate on a lake on its own, a student-bar platform that has to work on a Friday night.
+**Looking for a 4 month internship in summer 2027** — reinforcement learning or ML engineering in robotics.
 
-<!--
-**pauldebise/pauldebise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## Selected work
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| **[DebZero40](https://github.com/pauldebise/DebZero40)** | AlphaZero-style chess engine: MCTS guided by a residual CNN trained through distillation. UCI-compatible, live on [Lichess](https://lichess.org/@/debzero) at ~1000 nps on two CPU cores. | Python · TensorFlow · ONNX |
+| **[Autonomous surface vehicle](https://github.com/pauldebise/ddboat26)** | Boat that navigates Lake Guerlédan by itself: potential-field planning, PID heading control, GPS drift compensation, geofencing, two-boat coordination over UDP. | Python · GPS/IMU · Web HMI |
+| **[Foy'z platform](https://github.com/pauldebise/plateforme_foyz)** | Student-bar management platform in production at [foyz.fr](https://foyz.fr): cash register, student wallets, accounting, admin. CI, Docker, PostgreSQL. | Flask · PostgreSQL · Docker |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+`Python` `Linux` `C++` `SQL` `PyTorch` `TensorFlow` `NumPy` `Flask` `FastAPI` `PostgreSQL` `Docker` `GitHub Actions`
+## Currently
+- Following my robotics engineering studies at ENSTA (Institut polytechnique de Paris)
+- Building agentic AI and ML systems for clients through **Debise Développement**, my micro-enterprise.
+- IT system manager of the [Foy'z](foyz.fr)
+---
+**Brest, France** · [paul.debise@ensta.fr](mailto:paul.debise@ensta.fr) · [paul.debise@gmail.com](mailto:paul.debise@gmail.com) · [LinkedIn](https://www.linkedin.com/in/paul-debise/)
