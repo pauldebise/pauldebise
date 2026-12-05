@@ -1,4 +1,5 @@
 I'm a robotics engineering student at **ENSTA Bretagne**, working on autonomous marine robots, reinforcement learning and ML infrastructure. I like problems where the model has to survive in the real world: a chess engine that plays real games on Lichess, a boat that has to operate on a lake on its own, a student-bar platform that has to work on a Friday night.
+
 **Looking for a 4 month internship in summer 2027** — reinforcement learning or ML engineering in robotics.
 
 ---
